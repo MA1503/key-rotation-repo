@@ -1,4 +1,4 @@
-# haos-agent-key-rotation
+# HAOS key-rotation-repo
 
 **Secure SSH key rotation for Home Assistant AI agent access.**
 

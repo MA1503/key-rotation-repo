@@ -181,16 +181,6 @@ haos-agent-key-rotation/
 
 ---
 
-## Python — Not Evil
-
-Python is not evil. One compromised library (`litellm 1.82.7/1.82.8`) was the problem — not the language. That's like banning cars because one specific tire model had a recall.
-
-This script has **zero dependencies on LiteLLM**. You can read and verify it yourself.
-
-Dependencies: only `python-dotenv` and Python standard library.
-
----
-
 ## Recommended Setup for Getting Started
 
 - **Claude Pro** (~€20/month) — currently the most reliable way to get safe, traceable results without surprises

@@ -83,7 +83,7 @@ Copy both outputs (one long line each) into the `authorized_keys` field in the A
 ### Step 5: Test Connections
 
 ```bash
-# Replace YOUR_HAOS_IP with your actual IP (e.g. 192.168.178.26)
+# Replace YOUR_HAOS_IP with your actual IP (e.g. 192.168.1.100)
 
 # Test admin key
 ssh -i ~/Projects/HAOS/ssh_keys/id_ed25519_admin -p 22 root@YOUR_HAOS_IP

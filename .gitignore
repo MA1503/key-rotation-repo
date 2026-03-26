@@ -5,8 +5,14 @@
 !README.md
 !scripts/
 !scripts/rotate_agent_key.py
+
+# SSH Keys: ignore all real keys, allow examples only
 !ssh_keys/
+ssh_keys/*
 !ssh_keys/README.md
+!ssh_keys/*.example
+!ssh_keys/*.example.pub
+
 !templates/
 !templates/agents.md
 !.env.example

@@ -1,0 +1,13 @@
+# Ignore everything by default - this is a sensitive HA backup environment
+*
+
+# Allow only specific files
+!README.md
+!scripts/
+!scripts/rotate_agent_key.py
+!ssh_keys/
+!ssh_keys/README.md
+!templates/
+!templates/agents.md
+!.env.example
+!.gitignore

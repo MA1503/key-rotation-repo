@@ -17,3 +17,11 @@ ssh_keys/*
 !templates/agents.md
 !.env.example
 !.gitignore
+
+# Security Review Skill
+!security-review/
+!security-review/SKILL.md
+!security-review/README.md
+!security-review/README_DE.md
+!security-review/references/
+!security-review/references/*.md
